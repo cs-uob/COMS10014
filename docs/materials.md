@@ -128,7 +128,7 @@ Files linked to on this page will require you to log in with your university use
 ### Session 19, 30th Novemenber - 1st December
 
   - Topic: Discrete Distributions
-  - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/19-discrete.pdf?d=w340d30017d2a4f8a889464ee36c2657f&csf=1&web=1&e=fmL14j)
+  - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/19-discrete.pdf?d=w340d30017d2a4f8a889464ee36c2657f&csf=1&web=1&e=fmL14j), [recording](https://mediasite.bris.ac.uk/Mediasite/Play/0f3d765b3dba455685ac36951de094ae1d)
   - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w19-discrete_questions.pdf?d=w1365a4df2644400790d724e7d80bf994&csf=1&web=1&e=hG1tZy)
 
 ### Session 20, 2nd December - 3rd December
