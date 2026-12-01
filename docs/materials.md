@@ -123,7 +123,7 @@ Files linked to on this page will require you to log in with your university use
 
  - Topic: Continuous Variables and Expectation
  - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/18-expectation.pdf?d=waceb2893328942b5b567da941e4011d9&csf=1&web=1&e=vc5O0k), [recording](https://mediasite.bris.ac.uk/Mediasite/Play/2bc6d13991944e1d81e8e27764e4583b1d)
- - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w18-expectation_questions.pdf?d=w5c1730667c7243c5bc1a6bfdbca778d9&csf=1&web=1&e=o4WZAn)
+ - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w18-expectation_questions.pdf?d=w5c1730667c7243c5bc1a6bfdbca778d9&csf=1&web=1&e=o4WZAn), [solution](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w18-expectation_solutions.pdf?d=w283524f7f762405bad68356db6ef595c&csf=1&web=1&e=SDLpDj)
 
 ### Session 19, 30th Novemenber - 1st December
 
