@@ -134,3 +134,5 @@ Files linked to on this page will require you to log in with your university use
 ### Session 20, 2nd December - 3rd December
 
   - Topic: Continuous Distributions
+  - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/20-continuous.pdf?d=w63a25c24f79345c7a1e796f18f81d7be&csf=1&web=1&e=joeaPy)
+  - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScienceA2026-Staff/Shared%20Documents/w20-continuous_questions.pdf?d=wf8208773f9e44f75ad833708817a79d8&csf=1&web=1&e=TZhLn8)
