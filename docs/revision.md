@@ -27,6 +27,8 @@ They are not a complete guide to all the content, you should still incorporate t
 
   All questions are multiple choice, where each question has exactly 1 correct answer.
   Note that calculators are **NOT** permitted and that you are permitted to use one double sided A4 sheet of notes (printed or handwritten).
-
+  
+  The exam is **approximately** split as follows: 40% logic and proofs, 30% sets and combinatorics, and 30% probability. You may find it useful to follow this templating as a revision tool, but remember it is only a rough split.
+  
   - [Mock exam 1](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Revision/Math_A_2026_27_Exam__Mock_1_.pdf?d=waa39d3c098e04897babd2254579ab61d&csf=1&web=1&e=tleQI0)
   - [Mock exam 2](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Revision/Math_A_2026_27_Exam__Mock_2_.pdf?d=w51ebc2502d42414a8cdfc2d28e50b3ab&csf=1&web=1&e=1QpKF4)
