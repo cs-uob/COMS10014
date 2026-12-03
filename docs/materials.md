@@ -123,16 +123,16 @@ Files linked to on this page will require you to log in with your university use
 
  - Topic: Continuous Variables and Expectation
  - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/18-expectation.pdf?d=waceb2893328942b5b567da941e4011d9&csf=1&web=1&e=vc5O0k), [recording](https://mediasite.bris.ac.uk/Mediasite/Play/2bc6d13991944e1d81e8e27764e4583b1d)
- - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w18-expectation_questions.pdf?d=w5c1730667c7243c5bc1a6bfdbca778d9&csf=1&web=1&e=o4WZAn), [solution](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w18-expectation_solutions.pdf?d=w283524f7f762405bad68356db6ef595c&csf=1&web=1&e=SDLpDj)
+ - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w18-expectation_questions.pdf?d=w5c1730667c7243c5bc1a6bfdbca778d9&csf=1&web=1&e=o4WZAn), [solutions](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w18-expectation_solutions.pdf?d=w283524f7f762405bad68356db6ef595c&csf=1&web=1&e=SDLpDj)
 
 ### Session 19, 30th Novemenber - 1st December
 
   - Topic: Discrete Distributions
   - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/19-discrete.pdf?d=w340d30017d2a4f8a889464ee36c2657f&csf=1&web=1&e=fmL14j), [recording](https://mediasite.bris.ac.uk/Mediasite/Play/0f3d765b3dba455685ac36951de094ae1d)
-  - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w19-discrete_questions.pdf?d=w1365a4df2644400790d724e7d80bf994&csf=1&web=1&e=hG1tZy)
+  - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w19-discrete_questions.pdf?d=w1365a4df2644400790d724e7d80bf994&csf=1&web=1&e=hG1tZy), [solutions](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Worksheets/w19-discrete_solutions.pdf?d=w77831e4213384e40a224adfba1cf02d3&csf=1&web=1&e=jYMFKk)
 
 ### Session 20, 2nd December - 3rd December
 
   - Topic: Continuous Distributions
-  - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/20-continuous.pdf?d=w63a25c24f79345c7a1e796f18f81d7be&csf=1&web=1&e=joeaPy)
+  - Material: [notes](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScien_a25ddc36-68d6-11f1-bf67-9d9551d49f9e/Class%20Materials/Notes/20-continuous.pdf?d=w63a25c24f79345c7a1e796f18f81d7be&csf=1&web=1&e=joeaPy), [recording](https://mediasite.bris.ac.uk/Mediasite/Play/044bf89a544e4316995a8cdcec924c441d)
   - Problem Class: [worksheet](https://uob.sharepoint.com/:b:/r/teams/MathematicsforComputerScienceA2026-Staff/Shared%20Documents/w20-continuous_questions.pdf?d=wf8208773f9e44f75ad833708817a79d8&csf=1&web=1&e=TZhLn8)
